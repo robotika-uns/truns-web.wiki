@@ -3,10 +3,18 @@
 ***
 
 ### Home
-* [Pengenalan](https://github.com/robotika-uns/truns-web/wiki/#pengenalan)
-* [Roadmap](https://github.com/robotika-uns/truns-web/wiki/#roadmap)
-* [Milestones](https://github.com/robotika-uns/truns-web/wiki/#milestones)
+* [Pengenalan](https://github.com/robotika-uns/truns-web/wiki/#-pengenalan-)
+* [Roadmap](https://github.com/robotika-uns/truns-web/wiki/#-roadmap-)
+* [Milestones](https://github.com/robotika-uns/truns-web/wiki/#-milestones-)
 
 ### Berkontribusi
-* [Pendahuluan](https://github.com/robotika-uns/truns-web/wiki/Berkontribusi#pendahuluan)
-* [Alur Kontribusi](https://github.com/robotika-uns/truns-web/wiki/Berkontribusi#alur-kontribusi)
+* [Pendahuluan](https://github.com/robotika-uns/truns-web/wiki/Berkontribusi#-pendahuluan-)
+* [Prasyarat](https://github.com/robotika-uns/truns-web/wiki/Berkontribusi#-prasyarat-)
+* [Alur Kontribusi](https://github.com/robotika-uns/truns-web/wiki/Berkontribusi#-alur-kontribusi-)
+
+### Credits
+* [Project Maintainer](https://github.com/robotika-uns/truns-web/wiki/Credits#-project-maintainer-)
+* [Backend Developer](https://github.com/robotika-uns/truns-web/wiki/Credits#-backend-developer-)
+* [Frontend Developer](https://github.com/robotika-uns/truns-web/wiki/Credits#-frontend-developer-)
+* [Bug Hunter](https://github.com/robotika-uns/truns-web/wiki/Credits#-bug-hunter-)
+* [Wiki Creator](https://github.com/robotika-uns/truns-web/wiki/Credits#-wiki-creator-)
