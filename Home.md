@@ -1,1 +1,1 @@
-Home
+Welcome to the truns-web wiki!
