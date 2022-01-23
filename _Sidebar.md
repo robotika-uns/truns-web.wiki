@@ -4,6 +4,8 @@
 
 ### Home
 * [Pengenalan](https://github.com/robotika-uns/truns-web/wiki/#pengenalan)
+* [Roadmap](https://github.com/robotika-uns/truns-web/wiki/#roadmap)
+* [Milestones](https://github.com/robotika-uns/truns-web/wiki/#milestones)
 
 ### Berkontribusi
 * [Pendahuluan](https://github.com/robotika-uns/truns-web/wiki/Berkontribusi#pendahuluan)
